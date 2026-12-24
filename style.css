@@ -27,6 +27,7 @@ body {
     border-image-repeat: round;
 
     image-rendering: pixelated;
+    z-index: 1000;
 }
 
 #cover.done {
@@ -115,6 +116,8 @@ body {
     caret-color: transparent;
     color: white;
     transform: translateY(0px);
+    text-align: center;
+    font-family: "Chakra Petch", sans-serif;
 }
 
 #code-field-group > input[type="text"]:focus {
@@ -171,4 +174,38 @@ td {
 .quiz-button {
     width: 180px;
     height: 80px;
+}
+
+
+
+#challenges {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 100px;
+}
+
+.plink, .plock {
+    width: 80px;
+    height: 80px;
+    border-radius: 50px;
+    background-color: hsla(0, 0%, 0%, 0.25);
+    border: 4px solid hsla(0, 0%, 0%, 0.5);
+    display: block;
+    align-content: center;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: bold;
+    font-size: large;
+    transition: transform 0.2s ease-in-out;
+}
+
+.plink:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+.plock:hover {
+    cursor: not-allowed;
 }
