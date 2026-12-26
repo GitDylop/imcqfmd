@@ -1,0 +1,340 @@
+{
+    "c1": [
+        {
+            "question": "Kiek tradicinių patiekalų paprastai ruošiama Kūčių vakarienei Lietuvoje?",
+            "imagePath": "",
+            "answers": [
+                {
+                    "answers": "9",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "10",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "12",
+                    "isCorrect": true
+                },
+                {
+                    "answers": "14",
+                    "isCorrect": false
+                }
+            ]
+        },
+        {
+            "question": "Kuri šalis pradėjo tradiciją puošti Kalėdų eglutę namuose?",
+            "imagePath": "",
+            "answers": [
+                {
+                    "answers": "Norvegija",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "Vokietija",
+                    "isCorrect": true
+                },
+                {
+                    "answers": "Anglija",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "Suomija",
+                    "isCorrect": false
+                }
+            ]
+        },
+        {
+            "question": "Kuriais metais JAV pirmą kartą buvo išleistas filmas „Vienas namuose“ (Home Alone)?",
+            "imagePath": "",
+            "answers": [
+                {
+                    "answers": "1988 m.",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "1990 m.",
+                    "isCorrect": true
+                },
+                {
+                    "answers": "1992 m.",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "1994 m.",
+                    "isCorrect": false
+                }
+            ]
+        },
+        {
+            "question": "Kokia yra populiariausia Kalėdų giesmė, 1818 m. parašyta Austrijoje?",
+            "imagePath": "",
+            "answers": [
+                {
+                    "answers": "Tyli naktis",
+                    "isCorrect": true
+                },
+                {
+                    "answers": "Jingle Bells",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "O Holy Night",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "Deck the Halls",
+                    "isCorrect": false
+                }
+            ]
+        },
+        {
+            "question": "Kuri garsi XX a. įmonė savo reklamose išpopuliarino šiuolaikinį raudonai apsirengusio Kalėdų Senelio įvaizdį?",
+            "imagePath": "",
+            "answers": [
+                {
+                    "answers": "Pepsi",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "Coca-Cola",
+                    "isCorrect": true
+                },
+                {
+                    "answers": "Ford",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "Nestlé",
+                    "isCorrect": false
+                }
+            ]
+        }
+    ],
+
+    "c2": [
+        {
+            "question": "Kuriais metais buvo pristatytas pirmasis „iPhone“?",
+            "imagePath": "",
+            "answers": [
+                {
+                    "answers": "2005 m.",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "2007 m.",
+                    "isCorrect": true
+                },
+                {
+                    "answers": "2008 m.",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "2010 m.",
+                    "isCorrect": false
+                }
+            ]
+        },
+        {
+            "question": "Ką reiškia trumpinys „RAM“?",
+            "imagePath": "",
+            "answers": [
+                {
+                    "answers": "Read-Only Memory",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "Random Access Memory",
+                    "isCorrect": true
+                },
+                {
+                    "answers": "Rapid Application Module",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "Remote Access Management",
+                    "isCorrect": false
+                }
+            ]
+        },
+        {
+            "question": "Kuris HTTP būsenos kodas reiškia, kad užklausa sėkmingai įvykdyta (OK)?",
+            "imagePath": "",
+            "answers": [
+                {
+                    "answers": "200",
+                    "isCorrect": true
+                },
+                {
+                    "answers": "204",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "301",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "418",
+                    "isCorrect": false
+                }
+            ]
+        },
+        {
+            "question": "Kuriais metais U2 pasirodė Apple rugsėjo pristatyme?",
+            "imagePath": "",
+            "answers": [
+                {
+                    "answers": "2009 m.",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "2017 m.",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "2014 m.",
+                    "isCorrect": true
+                },
+                {
+                    "answers": "2012 m.",
+                    "isCorrect": false
+                }
+            ]
+        },
+        {
+            "question": "Kas buvo trečiasis Apple bendraįkūrėjas?",
+            "imagePath": "",
+            "answers": [
+                {
+                    "answers": "John Sculley",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "Mike Markkula",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "Ronald Wayne",
+                    "isCorrect": true
+                },
+                {
+                    "answers": "Jef Raskin",
+                    "isCorrect": false
+                }
+            ]
+        }
+    ],
+
+    "c3": [
+        {
+            "question": "Kada ši nuotrauka buvo padaryta?",
+            "imagePath": "./src/art/images/100.JPG",
+            "answers": [
+                {
+                    "answers": "2015 m.",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "2017 m.",
+                    "isCorrect": true
+                },
+                {
+                    "answers": "2018 m.",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "2016 m.",
+                    "isCorrect": false
+                }
+            ]
+        },
+        {
+            "question": "Kada ši nuotrauka buvo padaryta?",
+            "imagePath": "./src/art/images/200.JPG",
+            "answers": [
+                {
+                    "answers": "2010 m.",
+                    "isCorrect": true
+                },
+                {
+                    "answers": "2011 m.",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "2012 m.",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "2009 m.",
+                    "isCorrect": false
+                }
+            ]
+        },
+        {
+            "question": "Koks įvykis čia užfiksuotas?",
+            "imagePath": "./src/art/images/300.JPG",
+            "answers": [
+                {
+                    "answers": "Maudynės",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "Joninės Žirmūnų pleže.",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "Dovydo 6 gimtadienis.",
+                    "isCorrect": true
+                },
+                {
+                    "answers": "Godos 4 gimtadienis.",
+                    "isCorrect": false
+                }
+            ]
+        },
+        {
+            "question": "Kur ši nuotrauka buvo padaryta?",
+            "imagePath": "./src/art/images/400.JPG",
+            "answers": [
+                {
+                    "answers": "Panevėžyje",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "Vilniuje",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "Kaune",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "Klaipėdoje",
+                    "isCorrect": true
+                }
+            ]
+        },
+        {
+            "question": "Koks įvykis čia užfiksuotas?",
+            "imagePath": "./src/art/images/500.JPG",
+            "answers": [
+                {
+                    "answers": "KompASaS 2014 m.",
+                    "isCorrect": true
+                },
+                {
+                    "answers": "Aviacijos muziejus 2012 m.",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "Gabrieliaus gimtadienis",
+                    "isCorrect": false
+                },
+                {
+                    "answers": "Skrydis į Vokietiją",
+                    "isCorrect": false
+                }
+            ]
+        }
+    ]
+}

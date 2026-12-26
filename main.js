@@ -165,11 +165,43 @@ document.addEventListener("click", (event) => {
 });
 
 (() => {
+    const TARGET_CODE = "1ZB0EfJVcB";
+    const form = document.getElementById("first-code-fields");
+    const padlock = document.getElementById("padlock");
     const inputs = Array.from(document.querySelectorAll('#code-field-group > input[type="text"]'));
     if (!inputs.length) return;
 
     const extractChars = (text) => (text.match(/[A-Za-z0-9]/g) || []);
     const isSingleChar = (key) => /^[A-Za-z0-9]$/.test(key);
+    const getEnteredCode = () => inputs.map((el) => el.value).join("");
+
+    const triggerCodeFeedback = (state) => {
+        if (!padlock) return;
+        padlock.classList.remove("code-wrong", "code-ok");
+        void padlock.offsetWidth;
+        padlock.classList.add(state === "ok" ? "code-ok" : "code-wrong");
+    };
+
+    const verifyAndGo = () => {
+        const code = getEnteredCode();
+        if (code === TARGET_CODE) {
+            triggerCodeFeedback("ok");
+            window.location.assign(new URL("./w.html", window.location.href).toString());
+        } else {
+            triggerCodeFeedback("wrong");
+            const firstEmpty = inputs.find((el) => el.value === "");
+            (firstEmpty || inputs[0]).focus();
+        }
+    };
+
+    form?.addEventListener("submit", (event) => {
+        event.preventDefault();
+        verifyAndGo();
+    });
+
+    padlock?.addEventListener("click", () => {
+        verifyAndGo();
+    });
 
     inputs.forEach((input, idx) => {
         input.addEventListener("focus", () => {
@@ -215,6 +247,12 @@ document.addEventListener("click", (event) => {
         });
 
         input.addEventListener("keydown", (event) => {
+            if (event.key === "Enter") {
+                event.preventDefault();
+                verifyAndGo();
+                return;
+            }
+
             if (event.key === "Backspace") {
                 event.preventDefault();
                 if (input.value !== "") {
@@ -269,5 +307,86 @@ document.addEventListener("click", (event) => {
             nextFocus.focus();
             nextFocus.select();
         });
+    });
+})();
+
+(() => {
+    const widget = document.getElementById("help-widget");
+    const toggle = document.getElementById("help-toggle");
+    const menu = document.getElementById("help-menu");
+    const list = document.getElementById("help-list");
+    const summary = document.getElementById("help-keys-summary");
+    if (!widget || !toggle || !menu || !list) return;
+
+    let hints = [];
+    let loaded = false;
+
+    const formatKeyLabels = (items) =>
+        items.map((_, i) => `Raktas ${i + 1}`).join(", ");
+
+    const renderHints = (items) => {
+        list.innerHTML = "";
+        if (summary && items.length) {
+            summary.textContent = formatKeyLabels(items);
+        }
+
+        items.forEach((entry, index) => {
+            const keyLabel = `Raktas ${index + 1}`;
+            const item = document.createElement("div");
+            item.className = "help-item";
+            item.setAttribute("role", "listitem");
+
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "help-reveal-btn";
+            btn.setAttribute("aria-expanded", "false");
+            btn.innerHTML = `<span>${keyLabel}</span><span>Rodyti</span>`;
+
+            const text = document.createElement("p");
+            text.className = "help-hint-text";
+            text.textContent = entry.hint || "";
+            text.hidden = true;
+
+            btn.addEventListener("click", () => {
+                const revealing = text.hidden;
+                text.hidden = !revealing;
+                btn.setAttribute("aria-expanded", String(revealing));
+                btn.lastElementChild.textContent = revealing ? "Slėpti" : "Rodyti";
+            });
+
+            item.append(btn, text);
+            list.appendChild(item);
+        });
+    };
+
+    const ensureHintsLoaded = async () => {
+        if (loaded) return;
+        loaded = true;
+        try {
+            const res = await fetch("./src/hint.json", { cache: "no-store" });
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            const data = await res.json();
+            hints = Array.isArray(data) ? data : [];
+            renderHints(hints);
+        } catch (err) {
+            list.innerHTML = `<p class="help-hint-text" style="padding-top:14px;">Nepavyko įkelti užuominų (${err.message}).</p>`;
+        }
+    };
+
+    toggle.addEventListener("click", async () => {
+        const nextOpen = menu.hidden;
+        if (nextOpen) {
+            await ensureHintsLoaded();
+        }
+        menu.hidden = !nextOpen;
+        toggle.setAttribute("aria-expanded", String(nextOpen));
+    });
+
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && !menu.hidden) {
+            menu.hidden = true;
+            toggle.setAttribute("aria-expanded", "false");
+            toggle.focus();
+        }
     });
 })();

@@ -11,49 +11,85 @@
 </head>
 <body>
     <div id="quiz-board">
-    <div id="qheader">
-        <a href="./index.html" class="a-to-go" style="color: white;">&lt;- Atgal</a>
+        <div id="qheader">
+            <a href="./index.html" class="a-to-go qheader-back">&lt;- Atgal</a>
+            <h1 id="qheader-title">Protmūšis</h1>
+            <div id="qheader-score" aria-live="polite">
+                <span>Taškai:</span>
+                <strong id="quiz-score">0</strong>
+            </div>
+        </div>
+
+        <table>
+            <tr>
+                <th>Kalėdos</th>
+                <th>Apple / IT</th>
+                <th>Šeimos Akimirkos</th>
+            </tr>
+            <tr>
+                <td><button type="button" class="quiz-button" data-category="c1" data-points="100">100</button></td>
+                <td><button type="button" class="quiz-button" data-category="c2" data-points="100">100</button></td>
+                <td><button type="button" class="quiz-button" data-category="c3" data-points="100">100</button></td>
+            </tr>
+            <tr>
+                <td><button type="button" class="quiz-button" data-category="c1" data-points="200">200</button></td>
+                <td><button type="button" class="quiz-button" data-category="c2" data-points="200">200</button></td>
+                <td><button type="button" class="quiz-button" data-category="c3" data-points="200">200</button></td>
+            </tr>
+            <tr>
+                <td><button type="button" class="quiz-button" data-category="c1" data-points="300">300</button></td>
+                <td><button type="button" class="quiz-button" data-category="c2" data-points="300">300</button></td>
+                <td><button type="button" class="quiz-button" data-category="c3" data-points="300">300</button></td>
+            </tr>
+            <tr>
+                <td><button type="button" class="quiz-button" data-category="c1" data-points="400">400</button></td>
+                <td><button type="button" class="quiz-button" data-category="c2" data-points="400">400</button></td>
+                <td><button type="button" class="quiz-button" data-category="c3" data-points="400">400</button></td>
+            </tr>
+            <tr>
+                <td><button type="button" class="quiz-button" data-category="c1" data-points="500">500</button></td>
+                <td><button type="button" class="quiz-button" data-category="c2" data-points="500">500</button></td>
+                <td><button type="button" class="quiz-button" data-category="c3" data-points="500">500</button></td>
+            </tr>
+        </table>
+
+        <div id="quiz-end-banner" hidden>
+            <p id="quiz-end-message"></p>
+            <button type="button" id="quiz-retry-btn" class="quiz-action-btn" hidden>Bandyti dar kartą</button>
+        </div>
     </div>
 
-    <table>
-        <tr>
-            <th>Kalėdos</th>
-            <th>Apple / IT</th>
-            <th>Tema 3</th>
-            <th>Šeimos Akimirkos</th>
-        </tr>
-        <tr>
-            <td><button class="quiz-button">100</button></td>
-            <td><button class="quiz-button">100</button></td>
-            <td><button class="quiz-button">100</button></td>
-            <td><button class="quiz-button">100</button></td>
-        </tr>
-        <tr>
-            <td><button class="quiz-button">200</button></td>
-            <td><button class="quiz-button">200</button></td>
-            <td><button class="quiz-button">200</button></td>
-            <td><button class="quiz-button">200</button></td>
-        </tr>
-        <tr>
-            <td><button class="quiz-button">300</button></td>
-            <td><button class="quiz-button">300</button></td>
-            <td><button class="quiz-button">300</button></td>
-            <td><button class="quiz-button">300</button></td>
-        </tr>
-        <tr>
-            <td><button class="quiz-button">400</button></td>
-            <td><button class="quiz-button">400</button></td>
-            <td><button class="quiz-button">400</button></td>
-            <td><button class="quiz-button">400</button></td>
-        </tr>
-        <tr>
-            <td><button class="quiz-button">500</button></td>
-            <td><button class="quiz-button">500</button></td>
-            <td><button class="quiz-button">500</button></td>
-            <td><button class="quiz-button">500</button></td>
-        </tr>
-    </table>
+    <div id="quiz-modal-backdrop" class="quiz-modal-backdrop" hidden>
+        <div id="quiz-modal" role="dialog" aria-modal="true" aria-labelledby="quiz-modal-question">
+            <div class="quiz-modal-top">
+                <span id="quiz-modal-meta"></span>
+                <button type="button" id="quiz-modal-close" aria-label="Uždaryti">&times;</button>
+            </div>
+
+            <h2 id="quiz-modal-question"></h2>
+
+            <div id="quiz-modal-media" hidden>
+                <img id="quiz-modal-image" alt="">
+            </div>
+
+            <div id="quiz-modal-answers"></div>
+
+            <div id="quiz-modal-feedback" hidden>
+                <p id="quiz-feedback-text"></p>
+                <button type="button" id="quiz-modal-done" class="quiz-action-btn">Tęsti</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="quiz-reward-backdrop" class="quiz-modal-backdrop" hidden>
+        <div id="quiz-reward-box" role="dialog" aria-modal="true" aria-labelledby="quiz-reward-title">
+            <p class="quiz-reward-eyebrow">Tikslas pasiektas (2000+)</p>
+            <h2 id="quiz-reward-title">Raktas atrakintas</h2>
+            <div id="quiz-reward-key">3. B</div>
+            <button type="button" id="quiz-reward-close" class="quiz-action-btn">Grįžti į lentą</button>
+        </div>
     </div>
 </body>
 <script src="./main.js"></script>
+<script src="./quiz.js"></script>
 </html>

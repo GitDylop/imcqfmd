@@ -49,9 +49,24 @@ Sveikas!
         </form>
 
         <div id="challenges">
-            <!-- <a href="./quiz.html" class="plock a-to-go">Raktas 3</a> -->
+            <a href="./quiz.html" class="plink a-to-go">Raktas 3</a>
             <a href="./src/downloads/keys.zip" class="plink" download="keys.zip">Raktas 6/7/8</a>
             <a href="./src/downloads/key.wav" class="plink" download="key.wav">Raktas 10</a>
+        </div>
+
+        <div id="help-widget" aria-label="Pagalba">
+            <button
+                id="help-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="help-menu"
+            >
+                Pagalba
+            </button>
+
+            <div id="help-menu" hidden>
+                <div id="help-list" role="list"></div>
+            </div>
         </div>
     </div>
 </body>
