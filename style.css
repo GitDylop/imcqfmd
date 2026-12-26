@@ -609,3 +609,27 @@ th {
 #padlock.code-ok {
     filter: drop-shadow(0 0 14px hsla(145, 90%, 55%, 0.9));
 }
+
+
+
+#win-board {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(to bottom, hsl(290, 50%, 75%) 10%, hsl(240, 50%, 75%));
+    height: 100%;
+    align-items: center;
+}
+
+#wt {
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: bold;
+    color: rgb(50, 0, 50);
+    font-size: 100px;
+}
+
+#wd {
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: bold;
+    color: rgb(100, 0, 100);
+}
