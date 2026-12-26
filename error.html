@@ -9,7 +9,21 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
 </head>
-<body>
-    
+<body style="display: flex; justify-content: center; align-items: center; flex-direction: column; background-color: black; color: white;">
+    <h1 style="font-size: 100px; font-family: 'Chakra Petch', sans-serif;">4. ZERO - Error</h1>
+    <h3 style="font-size: 50px; font-family: 'Chakra Petch', sans-serif;">Per greitai... Palaukite...</h3>
 </body>
+<script>
+window.addEventListener("load", () => {
+    const dir = new URLSearchParams(window.location.search).get("dir");
+    if (!dir) return;
+
+    const target = new URL(dir, window.location.href);
+    if (target.origin !== window.location.origin) return;
+
+    setTimeout(() => {
+        window.location.assign(target.toString());
+    }, 3000);
+});
+</script>
 </html>
